@@ -1,0 +1,2 @@
+Need to load in CONCH model .bin file here for the scripts to access
+(via HuggingFace)
